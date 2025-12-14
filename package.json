@@ -1,0 +1,35 @@
+{
+  "name": "nlic-bookstore-api",
+  "version": "1.0.0",
+  "description": "Backend REST API built with Node.js, Express, TypeScript, and MySQL for the NLIC Bookstore Application. Supports full CRUD operations for managing products, including inventory, pricing, categories, and Christian-themed metadata.",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "keywords": [
+    "express",
+    "typescript",
+    "mysql",
+    "rest-api",
+    "bookstore",
+    "nlic"
+  ],
+  "author": "James Pinto",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "mysql2": "^3.11.3"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.7.4",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.6.3"
+  }
+}
